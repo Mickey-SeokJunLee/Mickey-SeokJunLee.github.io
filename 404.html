@@ -16,11 +16,13 @@
       html, body { height: 100%; background: #04271E; }
       body { overflow: hidden; overscroll-behavior: none; -webkit-tap-highlight-color: transparent; }
       #root { display: flex; height: 100%; flex: 1; }
+      /* iPhone home screen app: 100% leaves out the height of the status bar and an empty band shows at the bottom */
+      @media (display-mode: standalone) { html, body, #root { height: 100vh; } }
     </style>
   <link rel="icon" href="/favicon.ico"/></head>
   <body>
     <noscript>자바스크립트를 켜야 열 수 있습니다.</noscript>
     <div id="root"></div>
-  <script src="/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/_expo/static/js/web/__common-2443e82511331f7c951b15ae1bef84df.js" defer></script><script src="/_expo/static/js/web/entry-e757a459b5d40eff9c65e5e75fba8440.js" defer></script>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/_expo/static/js/web/__common-7a6890a92bf91e5e47839d595a0cfd0b.js" defer></script><script src="/_expo/static/js/web/entry-029b4295e30428ceb2cd1f01689c5816.js" defer></script>
 </body>
 </html>
