@@ -1,6 +1,6 @@
 {
-  "name": "골프AI코치",
-  "short_name": "골프AI코치",
+  "name": "AI골프코치",
+  "short_name": "AI골프코치",
   "description": "골프 스윙을 찍으면 고칠 점을 말로 알려 줍니다. 분석은 휴대폰 안에서만 합니다.",
   "lang": "ko",
   "id": "/",
